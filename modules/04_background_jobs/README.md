@@ -2,7 +2,7 @@
 
 Módulo 4 del bootcamp: cola de trabajos distribuida con Redis, worker asíncrono, reintentos, idempotencia y dead-letter queue.
 
-**Estado:** M4.01–M4.02 y M4.05–M4.07 cerrados. Proyecto, configuración validada, conectividad con Redis, worker con ciclo de vida y primer job encolado y ejecutado. En curso: política de errores, reintentos, idempotencia y DLQ.
+**Estado:** módulo cerrado tras el PR #9. Proyecto, configuración validada, worker con ciclo de vida, productor con pool inyectado, clasificación de errores, reintentos acotados, idempotencia con `order_id` y DLQ propia con CLI de replay.
 
 ## Qué es y qué no es
 
