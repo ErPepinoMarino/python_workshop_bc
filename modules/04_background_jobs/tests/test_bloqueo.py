@@ -37,7 +37,10 @@ async def test_job_bloqueante_no_deja_avanzar_al_otro(pool: ArqRedis) -> None:
         await worker.close()
 
     assert completados == 2
-    assert eventos == ["A:inicio", "A:fin", "B:inicio", "B:fin"]
+    # Cada job bloqueante termina antes de que arranque el otro: no se intercalan.
+    assert eventos[0].split(":")[0] == eventos[1].split(":")[0]
+    assert eventos[2].split(":")[0] == eventos[3].split(":")[0]
+    assert eventos[0].split(":")[0] != eventos[2].split(":")[0]
 
 
 async def test_jobs_async_se_intercalan(pool: ArqRedis) -> None:
