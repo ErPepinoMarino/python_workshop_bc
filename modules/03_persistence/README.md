@@ -145,4 +145,4 @@ tests/
 - `expire_on_commit=False` evita consultas implícitas al acceder a atributos después del commit.
 - El `id` lo genera PostgreSQL. En pruebas no se asume un valor concreto.
 - `precio` es `numeric(10,2)`: 10 dígitos totales, 2 decimales.
-- Pendiente para el Módulo 5: configuración de usuario con permisos mínimos y restricciones adicionales si el dominio las exige.
+- Fuera del alcance del bootcamp: usuario de base de datos con permisos mínimos y restricciones adicionales si el dominio las exige. El stack de Docker Compose usa el usuario `postgres` por simplicidad; en producción se separarían roles de migración y de aplicación.
